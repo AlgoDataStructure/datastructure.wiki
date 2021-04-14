@@ -57,6 +57,8 @@ git push origin <your-branch-name>  -f
 6. To merge the last two commits
     
    `git reset --soft "HEAD^"`
+
    `git commit --amend`
+
    `git push -f`
 
