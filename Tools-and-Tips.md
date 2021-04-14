@@ -53,3 +53,10 @@ git push origin <your-branch-name>  -f
    `git cherry-pick -n 8b5768943b653dba1bd9c4787c66196f37b0a79c`
 
    `git reset head --hard`
+
+6. To merge the last two commits
+    
+   `git reset --soft "HEAD^"`
+   `git commit --amend`
+   `git push -f`
+
