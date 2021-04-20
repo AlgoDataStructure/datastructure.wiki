@@ -62,3 +62,8 @@ git push origin <your-branch-name>  -f
 
    `git push -f`
 
+7. delete all branch except `main`
+
+```
+git branch | grep -v "master" | xargs git branch -D
+```
